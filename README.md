@@ -6,7 +6,7 @@ A ready-to-use classroom for **Flutter Tutor**, the VS Code teacher that types F
 flutter-tutor-classroom/
 ├── .devcontainer/
 │   ├── devcontainer.json            # sets up Flutter, Claude CLI and the extension
-│   └── flutter-tutor-0.9.0.vsix     # the Flutter Tutor extension
+│   └── flutter-tutor-0.9.1.vsix     # the Flutter Tutor extension
 ├── projects/                        # apps the tutor creates are saved here
 └── README.md
 ```
@@ -24,5 +24,5 @@ Sound plays in your browser. Click once on the page if the browser blocks audio.
 - Optional: run `claude` in the terminal and log in to let students generate new lessons. The 13 bundled lessons work without it.
 
 ## Notes
-- The extension is installed by `postCreateCommand`. If it is missing, open the Extensions view, choose **... → Install from VSIX**, and select `.devcontainer/flutter-tutor-0.9.0.vsix`.
+- The extension is installed by `postCreateCommand`. If it is missing, open the Extensions view, choose **... → Install from VSIX**, and select `.devcontainer/flutter-tutor-0.9.1.vsix`.
 - This setup has not been tested in a real Codespace yet.
