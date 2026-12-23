@@ -1,12 +1,13 @@
 {
-  "name": "Flutter Tutor Classroom",
+  "name": "Code Tutor Classroom",
   "image": "ghcr.io/cirruslabs/flutter:stable",
   "forwardPorts": [8080],
   "customizations": {
     "vscode": {
       "extensions": [
         "Dart-Code.flutter",
-        "ms-python.python"
+        "ms-python.python",
+        "ms-vscode.cpptools"
       ],
       "settings": {
         "editor.formatOnSave": true,
