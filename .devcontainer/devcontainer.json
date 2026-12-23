@@ -1,7 +1,9 @@
 {
   "name": "Code Tutor Classroom",
   "image": "ghcr.io/cirruslabs/flutter:stable",
-  "forwardPorts": [8080],
+  "forwardPorts": [
+    8080
+  ],
   "customizations": {
     "vscode": {
       "extensions": [
@@ -12,9 +14,12 @@
       "settings": {
         "editor.formatOnSave": true,
         "editor.tabSize": 2,
-        "dart.previewFlutterUiGuides": true
+        "dart.previewFlutterUiGuides": true,
+        "flutterTutor.audioOutput": "panel",
+        "flutterTutor.webDevice": "web-server",
+        "flutterTutor.projectsFolder": "/workspaces/flutter-tutor-classroom/projects"
       }
     }
   },
-  "postCreateCommand": "flutter config --enable-web && flutter doctor"
+  "postCreateCommand": "bash -c 'S=; [ \"$(id -u)\" != 0 ] && S=sudo; $S apt-get update && $S apt-get install -y build-essential python3 python3-venv python3-pip; flutter config --enable-web; flutter doctor; code --install-extension .devcontainer/code-tutor-1.0.0.vsix || echo \"Install .devcontainer/code-tutor-1.0.0.vsix manually (Extensions > ... > Install from VSIX)\"'"
 }

@@ -26,3 +26,6 @@ Sound plays in your browser. Click once on the page if the browser blocks audio.
 ## Notes
 - The extension is installed by `postCreateCommand`. If it is missing, open the Extensions view, choose **... → Install from VSIX**, and select `.devcontainer/code-tutor-1.0.0.vsix`.
 - This setup has not been tested in a real Codespace yet.
+
+## What the Codespace installs
+`.devcontainer/devcontainer.json` uses the Flutter image, then installs `build-essential` (g++ for C++), Python 3 with `venv` and `pip`, turns on Flutter web, tries to install the Code Tutor extension from `.devcontainer/code-tutor-1.0.0.vsix`, and sets the tutor to play sound in the browser (`audioOutput: panel`). If the tutor icon is missing, install the `.vsix` by hand (Extensions, then `...`, then Install from VSIX). Not tested in a real Codespace.
